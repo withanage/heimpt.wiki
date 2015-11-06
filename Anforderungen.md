@@ -1,4 +1,4 @@
-# Anforderungen/Issues/Testszenarien
+## Anforderungen, Issues, Testszenarien
 
 ### Stichpunkte OMP-Treffen vom 6.11.15
 _(to be expanded)_
