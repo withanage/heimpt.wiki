@@ -7,3 +7,4 @@ _(to be expanded)_
 * mehrspaltiges Layout
 * Einbettung von Schriften
 * Einbettung von CMYK-Farbprofilen
+* Verhalten bei Seitenumbrüchen (s. Latex)
