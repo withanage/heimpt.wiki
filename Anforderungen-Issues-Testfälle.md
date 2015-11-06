@@ -1,6 +1,5 @@
 ### Stichpunkte OMP-Treffen vom 6.11.15
-
-__(to be expanded)
+_(to be expanded)_
 
 * Geschwindigkeit
 * Platzierung von Bildern
