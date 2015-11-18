@@ -1,6 +1,6 @@
 ## Miscellaneous Smaller Tests
 
-### Right-to-left Language Support
+### Right-to-left Language Support :heavy_check_mark:
 
 * :grey_exclamation: use an [OTL](http://mpdf1.com/manual/index.php?tid=502) font to display complex scripts
 
