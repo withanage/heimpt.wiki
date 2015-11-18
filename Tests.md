@@ -1,3 +1,11 @@
+## Miscellaneous Smaller Tests
+
+### Right-to-left Language Support
+
+* :grey_exclamation: use an [OTL](http://mpdf1.com/manual/index.php?tid=502) font to display complex scripts
+
+https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/rightToLeftFonts.pdf
+
 ## Habenstein
 
 [src (docx, xml)](https://github.com/withanage/mpt/tree/master/static/tests/habenstein/src)
