@@ -1,4 +1,4 @@
-## Miscellaneous Smaller Tests
+## Miscellaneous Tests
 
 ### Right-to-left Language Support :heavy_check_mark:
 
@@ -13,7 +13,7 @@ https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/rightToLeftFo
 
 https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/footnotes.pdf
 
-## Habenstein
+## Habenstein Tests
 
 [src (docx, xml)](https://github.com/withanage/mpt/tree/master/static/tests/habenstein/src)
 [pdf](https://github.com/withanage/mpt/tree/master/static/tests/habenstein/pdf)
