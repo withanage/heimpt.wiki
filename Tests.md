@@ -6,6 +6,13 @@
 
 https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/rightToLeftFonts.pdf
 
+### Footnote placement  :heavy_multiplication_x:
+
+* neither mPDF nor Weasyprint currently support CSS footnotes
+* instead, footnotes are handled as references and placed in the back of the document
+
+https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/footnotes.pdf
+
 ## Habenstein
 
 [src (docx, xml)](https://github.com/withanage/mpt/tree/master/static/tests/habenstein/src)
