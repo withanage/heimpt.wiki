@@ -10,4 +10,4 @@ _(to be expanded)_
 * Einbettung von Schriften
 * Einbettung von CMYK-Farbprofilen
 * Verhalten bei Seitenumbrüchen (s. Latex)
-* Silbentrennung
+* Silbentrennung (Wörterbücher/Regeln)
