@@ -2,9 +2,12 @@
 ## Requirements
 ## External Resources
 
-| Category        | Subject          | Link  |
+| Category        | Description          | Link  |
 | ------------- |:-------------:| -----:|
-| XML | Book Publishing with JATS  | [:link:](http://www.ncbi.nlm.nih.gov/books/NBK62098/) |
+| XML | JATS book DTD | [:link:](http://www.ncbi.nlm.nih.gov/books/NBK62098/) |
+| XSL-FO | Examples | [:link:](http://www.data2type.de/xml-xslt-xslfo/xsl-fo/)
+
+
 
 
 
