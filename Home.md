@@ -1,7 +1,10 @@
 # Overview
 ## Requirements
 ## External Resources
-### JATS-XML 
-* [Book Publishing with JATS](http://www.ncbi.nlm.nih.gov/books/NBK62098/) 
+
+| Category        | Subject          | Link  |
+| ------------- |:-------------:| -----:|
+| XML | Book Publishing with JATS  | [:link](http://www.ncbi.nlm.nih.gov/books/NBK62098/) |
+
 
 
