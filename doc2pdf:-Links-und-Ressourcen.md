@@ -15,6 +15,7 @@
 ### FO
 
 * https://xmlgraphics.apache.org/fop/fo.html
+* [Multi-language] (http://www.antennahouse.com/XSLsample/multi.htm)
 
 ### XSL-FO vs CSS
 
