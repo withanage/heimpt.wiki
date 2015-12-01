@@ -20,3 +20,7 @@
 ### XSL-FO vs CSS
 
 * http://www.rockweb.co.uk/blog/2014/06/xsl-fo-is-dead,-css-paged-media-is-prime-suspect/
+
+### XSLT processors
+
+* http://www.sagehill.net/docbookxsl/XSLprocessors.html#XSLTprocessors
