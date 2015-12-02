@@ -12,6 +12,8 @@
 
 ## Literatur
 
+* [JATS book DTD](http://www.ncbi.nlm.nih.gov/books/NBK62098/)
+
 ### FO
 
 * https://xmlgraphics.apache.org/fop/fo.html
@@ -25,3 +27,8 @@
 
 * http://www.sagehill.net/docbookxsl/XSLprocessors.html#XSLTprocessors
 * http://www.sagehill.net/docbookxsl/FOprocessors.html
+
+## Beispiele
+
+* [XSL-FO](http://www.data2type.de/xml-xslt-xslfo/xsl-fo/)
+
