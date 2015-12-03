@@ -1,6 +1,6 @@
 ## Supported PDF Profiles
 
-[List of PDF/X standards](https://en.wikipedia.org/wiki/PDF/X#List_of_the_PDF.2FX_standards)
+* [list of PDF/X standards](https://en.wikipedia.org/wiki/PDF/X#List_of_the_PDF.2FX_standards)
 
 ### Antenna House
 
