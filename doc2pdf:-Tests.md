@@ -6,6 +6,10 @@
 | footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | endnotes |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | PDF/A |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
+| hyphenation dict |
+| PDF versions |
+| font embedding |
+| image options |
 
 # Test Reports
 
