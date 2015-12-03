@@ -48,6 +48,6 @@ PDF/X-4
 From http://mpdf1.com/manual/index.php?tid=420 and http://mpdf1.com/manual/index.php?tid=481
 
 ```
-mPDF/A1-b
-mPDF/X-1a:2003
+PDF/A1-b
+PDF/X-1a:2003
 ```
