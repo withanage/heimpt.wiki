@@ -4,6 +4,7 @@
 |---|:---:|:---:|:---:|:---:|
 | PDF bookmarks | [ :white_check_mark:](http://mpdf1.com/manual/index.php?tid=118) |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
+| page breaking footnotes | :x:  |  ? |  :white_check_mark: |  :white_check_mark: |
 | endnotes |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | PDF/A |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | hyphenation dict |
