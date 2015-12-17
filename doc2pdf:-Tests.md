@@ -10,7 +10,7 @@
 | hyphenation dict |
 | PDF versions |
 | font embedding |
-| image options |
+| image options | |   | see below | see below |
 
 # Test Reports
 
@@ -47,3 +47,19 @@ https://github.com/withanage/mpt/tree/master/static/tests/habenstein/pdf/html2pd
 * full document only (references)
 
 https://github.com/withanage/mpt/blob/master/static/tests/habenstein/pdf/html2pdfA/hst.full.pdf
+
+### Images
+
+Stock FOP 2.0:
+* Bitmap images: PNG working, uncompressed TIFF only
+* Greyscale: TIFF - issues with Gamma
+* RGB: TIFF format not fully supported (ZIP compression not working)
+* CMYK: not working, crashes
+
+FOP integrated in Oxygen 16
+* JPEG: issues reading dimensions of the image (seems that FOP uses a standard of 72 dpi while ignoring the resolution defined in the image file)
+* TIFF: less problematic, CMYK working
+* PNG: no problems
+
+AH6.2
+* Seems to handle all cases well.
