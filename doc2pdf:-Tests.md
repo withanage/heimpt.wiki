@@ -9,7 +9,7 @@
 | multi-column footnotes | :x:  |  ? | :x: |  :white_check_mark: (propr.) |
 | endnotes |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | PDF/A |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| hyphenation dict |
+| hyphenation dict |  ? |  ? |  :white_check_mark: |  :white_check_mark: |
 | PDF versions |
 | font embedding |
 | image options | |   | see below | see below |
