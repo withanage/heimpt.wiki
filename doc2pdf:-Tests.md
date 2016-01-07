@@ -58,7 +58,7 @@ https://github.com/withanage/mpt/blob/master/static/tests/habenstein/pdf/html2pd
 
 ### Floating elements
 
-Floating elements are layout elements (text boxes, images, tables, formulae etc.) which can be taken out of the text flow to be placed in the next page or column--usually for fitting reasons.
+Floating elements are layout elements (text boxes, images, tables, formulae etc.) which--unlike inline elements--can be taken out of the text flow to be placed on the next page or column--usually for fitting reasons.
 
 FOP: Supports floats in a very basic way, but no text wrap around them.
 AHF: Supports floats and text wrap. Proprietary options allow a finer adjustment of float placement.
