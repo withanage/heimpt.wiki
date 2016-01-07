@@ -54,6 +54,13 @@ https://github.com/withanage/mpt/tree/master/static/tests/habenstein/pdf/html2pd
 
 https://github.com/withanage/mpt/blob/master/static/tests/habenstein/pdf/html2pdfA/hst.full.pdf
 
+### Floating elements
+
+Floating elements are layout elements (text boxes, images, tables, formulae etc.) which can be taken out of the text flow to be placed in the next page or column--usually for fitting reasons.
+
+FOP: Supports floats in a very basic way, but no text wrap around them.
+AHF: Supports floats and text wrap. Proprietary options allow a finer adjustment of float placement.
+
 ### Images
 
 Stock FOP 2.0:
