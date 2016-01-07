@@ -29,6 +29,7 @@ https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/rightToLeftFo
 
 * neither mPDF nor Weasyprint currently support CSS footnotes
 * instead, footnotes are handled as references and placed in the back of the document
+* AHF implements additional footnote layout features that are not part of the XSL standard
 
 https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/footnotes.pdf
 
