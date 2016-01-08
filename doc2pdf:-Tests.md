@@ -63,6 +63,8 @@ Floating elements are layout elements (text boxes, images, tables, formulae etc.
 FOP: Supports floats in a very basic way, but no text wrap around them.
 AHF: Supports floats and text wrap. Proprietary options allow a finer adjustment of float placement.
 
+The algorithms that place floating elements on the page seem to be very limited in FOP and AHF. E. g. the formatters cannot--in multicolumn layouts--be instructed to place a floating element at the bottom of the outer column if there is already one placed at the top of the inner column.
+
 ### Images
 
 Stock FOP 2.0:
@@ -78,3 +80,7 @@ FOP integrated in Oxygen 16
 
 AH6.2
 * Seems to handle all cases well.
+
+### Restrictions in multi column layouts
+
+* Neither FOP nor AHF seems to support vertical justification of text. It can be tolerated in single column layouts but is a major aesthetic issue in multi column layouts: Columns may end uneven at the bottom of the page, which should be avoided.
