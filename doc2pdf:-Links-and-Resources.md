@@ -1,17 +1,16 @@
-## Dokumentation
+## Docoumentation
 
 * [Antenna House Formatter](www.antennahouse.com/product/ahf60/docs/)
 * [Apache FOP]()
 * [mPDF](http://mpdf1.com/manual/)
 * [Prince](http://www.princexml.com/doc/)
 
-### Funktionalität
+### Functionality
 
 * [mPDF: Supported CSS](http://mpdf1.com/manual/index.php?tid=34)
 * [Apache FOP Compliance](https://xmlgraphics.apache.org/fop/compliance.html)
 
-## Literatur
-
+## References
 * [JATS book DTD](http://www.ncbi.nlm.nih.gov/books/NBK62098/)
 
 ### FO
@@ -28,7 +27,6 @@
 * http://www.sagehill.net/docbookxsl/XSLprocessors.html#XSLTprocessors
 * http://www.sagehill.net/docbookxsl/FOprocessors.html
 
-## Beispiele
-
+## Examples
 * [XSL-FO](http://www.data2type.de/xml-xslt-xslfo/xsl-fo/)
 
