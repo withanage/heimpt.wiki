@@ -18,7 +18,7 @@
 | image options | |   | see below | see below |
 | floating elements | |   | (:white_check_mark:) | :white_check_mark: |
 | text wrapping | |   | :x: | :white_check_mark: (propr.) |
-| double columns | :x: | :white_check_mark:  |  | |
+| double columns | :x: | :white_check_mark:  | :x: | :white_check_mark: |
 
 # Test Reports
 
@@ -85,4 +85,4 @@ AH6.2
 ### Restrictions in multi column layouts
 
 * Neither FOP nor AHF seems to support vertical justification of text. It can be tolerated in single column layouts but is a major aesthetic issue in multi column layouts: Columns may end uneven at the bottom of the page, which should be avoided.
-* AHF supports balanced columns, FOP does not.
+* AHF and Prince support balanced columns, FOP does not.
