@@ -18,6 +18,7 @@
 | image options | |   | see below | see below |
 | floating elements | |   | (:white_check_mark:) | :white_check_mark: |
 | text wrapping | |   | :x: | :white_check_mark: (propr.) |
+| double columns | :x: | :white_check_mark:  |  | |
 
 # Test Reports
 
