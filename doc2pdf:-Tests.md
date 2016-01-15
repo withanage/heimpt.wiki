@@ -1,25 +1,39 @@
 # Overview
 
 | *test* | mPDF | Prince | FOP | AHF |
-|---|:---:|:---:|:---:|:---:|
+| :--- | :---: | :---: | :---: | :---: |
+|||||
+|**Links**||||
+|||||
 | PDF bookmarks | [ :white_check_mark:](http://mpdf1.com/manual/index.php?tid=118) |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | cross references |    |    |  :white_check_mark: |  :white_check_mark: |
+|||||
+| **Foot- and endnotes** ||||
+|||||
+| endnotes |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | page breaking footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | continuous footnotes | :x:  |  ? | :x: |  :white_check_mark: (propr.) |
 | multi-column footnotes | :x:  |  :white_check_mark: | :x: |  :white_check_mark: (propr.) |
-| endnotes |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| PDF versions |
+|||||
+| **PDF versions** ||||
+|||||
 | PDF/A |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | PDF/X |
 | PDF metadata |
-| hyphenation dict |  ? |  ? |  :white_check_mark: |  :white_check_mark: |
+|||||
+| **Columns**||||
+|||||
+| multi-column layout | :x: | :white_check_mark:  |  :white_check_mark: | :white_check_mark: |
+| balanced columns | :x: | :white_check_mark:  | :x: | :white_check_mark: |
+|||||
+| **Miscellaneous* ||||
+|||||
+| hyphenation dict |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | font embedding |
 | image options | |   | see below | see below |
 | floating elements | |   | (:white_check_mark:) | :white_check_mark: |
 | text wrapping | |   | :x: | :white_check_mark: (propr.) |
-| multi-column layout | :x: | :white_check_mark:  |  :white_check_mark: | :white_check_mark: |
-| balanced columns | :x: | :white_check_mark:  | :x: | :white_check_mark: |
 
 # Test Reports
 
