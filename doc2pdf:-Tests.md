@@ -24,16 +24,16 @@
 |||||
 | **Columns**||||
 |||||
-| multi-column layout | :x: | :white_check_mark:  |  :white_check_mark: | :white_check_mark: |
-| balanced columns | :x: | :white_check_mark:  | :x: | :white_check_mark: |
+| multi-column layout | :x: | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  |  :white_check_mark: | :white_check_mark: |
+| balanced columns | :x: | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  | :x: | :white_check_mark: |
 |||||
 | **Miscellaneous** ||||
 |||||
 | hyphenation dict |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | font embedding |
 | image options | |   | see below | see below |
-| floating elements | |   | (:white_check_mark:) | :white_check_mark: |
-| text wrapping | |   | :x: | :white_check_mark: :lock:|
+| floating elements | |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf) | (:white_check_mark:) | :white_check_mark: |
+| text wrapping | | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf)  | :x: | :white_check_mark: :lock:|
 
 # Test Reports
 
