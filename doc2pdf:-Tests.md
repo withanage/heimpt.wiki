@@ -5,16 +5,16 @@
 |||||
 |**Links**||||
 |||||
-| PDF bookmarks | :white_check_mark:[:paperclip:](http://mpdf1.com/manual/index.php?tid=118) |  :white_check_mark: [:paperclip:](http://www.princexml.com/doc/pdf-bookmarks/) |  :white_check_mark: |  :white_check_mark: |
-| cross references |    | :white_check_mark: [:paperclip:](http://www.princexml.com/doc/7.1/cross-references/)   |  :white_check_mark: |  :white_check_mark: |
+| PDF bookmarks | :white_check_mark:[:page_facing_up:](http://mpdf1.com/manual/index.php?tid=118) |  :white_check_mark: [:page_facing_up:](http://www.princexml.com/doc/pdf-bookmarks/) |  :white_check_mark: |  :white_check_mark: |
+| cross references |    | :white_check_mark: [:page_facing_up:](http://www.princexml.com/doc/7.1/cross-references/)   |  :white_check_mark: |  :white_check_mark: |
 |||||
 | **Foot- and endnotes** ||||
 |||||
 | endnotes |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| footnotes | :x:  |  :white_check_mark: |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf) |  :white_check_mark: |
-| page breaking footnotes | :x:  |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf) |  :white_check_mark: |  :white_check_mark: |
+| footnotes | :x:  |  :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf) | :white_check_mark: |  :white_check_mark: |
+| page breaking footnotes | :x:  |  :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf) |  :white_check_mark: |  :white_check_mark: |
 | continuous footnotes | :x:  | :white_check_mark: | :x: |  :white_check_mark: :lock: |
-| multi-column footnotes | :x:  |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf) | :x: |  :white_check_mark: :lock: |
+| multi-column footnotes | :x:  |  :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf) | :x: |  :white_check_mark: :lock: |
 |||||
 | **PDF versions** ||||
 |||||
@@ -24,16 +24,16 @@
 |||||
 | **Columns**||||
 |||||
-| multi-column layout | :x: | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  |  :white_check_mark: | :white_check_mark: |
-| balanced columns | :x: | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  | :x: | :white_check_mark: |
+| multi-column layout | :x: | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  |  :white_check_mark: | :white_check_mark: |
+| balanced columns | :x: | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  | :x: | :white_check_mark: |
 |||||
 | **Miscellaneous** ||||
 |||||
 | hyphenation dict |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | font embedding |
 | image options | |   | see below | see below |
-| floating elements | |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf) | (:white_check_mark:) | :white_check_mark: |
-| text wrapping | | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf)  | :x: | :white_check_mark: :lock:|
+| floating elements | |  :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf) | (:white_check_mark:) | :white_check_mark: |
+| text wrapping | | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf)  | :x: | :white_check_mark: :lock:|
 
 # Test Reports
 
