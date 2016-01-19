@@ -13,7 +13,7 @@
 | endnotes |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | page breaking footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| continuous footnotes | :x:  | :white_check_mark: | :x: |  :white_check_mark: (propr.) |
+| continuous footnotes | :x:  | :white_check_mark: | :x: |  :white_check_mark: :lock: |
 | multi-column footnotes | :x:  |  :white_check_mark: | :x: |  :white_check_mark: (propr.) |
 |||||
 | **PDF versions** ||||
