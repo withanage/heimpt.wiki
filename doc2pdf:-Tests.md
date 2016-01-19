@@ -14,7 +14,7 @@
 | footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | page breaking footnotes | :x:  |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
 | continuous footnotes | :x:  | :white_check_mark: | :x: |  :white_check_mark: :lock: |
-| multi-column footnotes | :x:  |  :white_check_mark: | :x: |  :white_check_mark: (propr.) |
+| multi-column footnotes | :x:  |  :white_check_mark: | :x: |  :white_check_mark: :lock: |
 |||||
 | **PDF versions** ||||
 |||||
@@ -33,7 +33,7 @@
 | font embedding |
 | image options | |   | see below | see below |
 | floating elements | |   | (:white_check_mark:) | :white_check_mark: |
-| text wrapping | |   | :x: | :white_check_mark: (propr.) |
+| text wrapping | |   | :x: | :white_check_mark: :lock:|
 
 # Test Reports
 
