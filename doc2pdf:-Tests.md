@@ -6,7 +6,7 @@
 |**Links**||||
 |||||
 | PDF bookmarks | [ :white_check_mark:](http://mpdf1.com/manual/index.php?tid=118) |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| cross references |    |    |  :white_check_mark: |  :white_check_mark: |
+| cross references |    | :white_check_mark: [:paperclip:](http://www.princexml.com/doc/7.1/cross-references/)   |  :white_check_mark: |  :white_check_mark: |
 |||||
 | **Foot- and endnotes** ||||
 |||||
