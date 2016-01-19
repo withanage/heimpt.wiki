@@ -19,8 +19,8 @@
 | **PDF versions** ||||
 |||||
 | PDF/A |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| PDF/X |
-| PDF metadata |
+| PDF/X | | :white_check_mark: |
+| PDF metadata ||:white_check_mark:|
 |||||
 | **Columns**||||
 |||||
