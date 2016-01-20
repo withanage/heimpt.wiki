@@ -20,7 +20,7 @@
 |||||
 | PDF/A |  :white_check_mark: |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/wiki/doc2pdf:-Reference-Excerpts#prince) |  :white_check_mark: |  :white_check_mark: |
 | PDF/X | | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/wiki/doc2pdf:-Reference-Excerpts#prince) |
-| PDF metadata ||:white_check_mark:|
+| PDF metadata ||:white_check_mark:[:page_facing_up:](http://www.princexml.com/doc/pdf-metadata/)|
 |||||
 | **Columns**||||
 |||||
