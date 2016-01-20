@@ -18,8 +18,8 @@
 |||||
 | **PDF versions** ||||
 |||||
-| PDF/A |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| PDF/X | | :white_check_mark: |
+| PDF/A |  :white_check_mark: |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/wiki/doc2pdf:-Reference-Excerpts#prince) |  :white_check_mark: |  :white_check_mark: |
+| PDF/X | | :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/wiki/doc2pdf:-Reference-Excerpts#prince) |
 | PDF metadata ||:white_check_mark:|
 |||||
 | **Columns**||||
@@ -30,8 +30,8 @@
 | **Miscellaneous** ||||
 |||||
 | hyphenation dict |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
-| font embedding |
-| image options | |   | see below | see below |
+| font embedding | | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/fonts.prince.pdf) | | |
+| image options | | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/images.prince.pdf) | see below | see below |
 | floating elements | |  :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf) | (:white_check_mark:) | :white_check_mark: |
 | text wrapping | | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/wrapAndFloat.prince.pdf)  | :x: | :white_check_mark: :lock:|
 
