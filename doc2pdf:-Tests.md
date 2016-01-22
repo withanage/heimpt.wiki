@@ -27,6 +27,13 @@
 | multi-column layout | :x: | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  |  :white_check_mark: | :white_check_mark: |
 | balanced columns | :x: | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  | :x: | :white_check_mark: |
 |||||
+| **Page flow**||||
+|||||
+| Facing pages |  | :white_check_mark: |  :white_check_mark: | :white_check_mark: |
+| First page |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |
+| Last page |  | :x: | :white_check_mark: | :white_check_mark: |
+| Forced odd/even page count |  | :x: | :white_check_mark: | :white_check_mark: |
+|||||
 | **Miscellaneous** ||||
 |||||
 | hyphenation dict |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |  :white_check_mark: |
