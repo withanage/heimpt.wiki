@@ -24,7 +24,7 @@
 |||||
 | **Columns**||||
 |||||
-| multi-column layout | :x: | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  |  :white_check_mark: | :white_check_mark: |
+| multi-column layout | :x: | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  |  :white_check_mark: | :white_check_mark:  [:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/columns-ahf.pdf)|
 | balanced columns | :x: | :white_check_mark:[:paperclip:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/doubleColumned.prince.pdf)  | :x: | :white_check_mark: |
 |||||
 | **Page flow**||||
