@@ -6,7 +6,7 @@
 |**Links**||||
 |||||
 | PDF bookmarks | :white_check_mark:[:page_facing_up:](http://mpdf1.com/manual/index.php?tid=118) |  :white_check_mark: [:page_facing_up:](http://www.princexml.com/doc/pdf-bookmarks/) |  :white_check_mark: |  :white_check_mark: |
-| cross references |    | :white_check_mark: [:page_facing_up:](http://www.princexml.com/doc/7.1/cross-references/)   |  :white_check_mark: |  :white_check_mark:[:page_facing_up:](https://github.com/withanage/mpt/blob/master/static/tests/misc/pdf/Images-AH62.pdf) |
+| cross references |    | :white_check_mark: [:page_facing_up:](http://www.princexml.com/doc/7.1/cross-references/)   |  :white_check_mark: |  :white_check_mark: |
 |||||
 | **Foot- and endnotes** ||||
 |||||
