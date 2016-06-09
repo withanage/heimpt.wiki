@@ -2,7 +2,7 @@
 **Can be used to create a monograph/edited volume from a set of  chapters or a journal  from  a  set of articles. Can be combined with meTypeset, which is the typsetting tool to convert MS-Word/Open Office documents ** 
 
 ## Features
-* JSON based configuration ()
+* JSON based configuration (planned to interrgrate with OMP)
 * Creates a zipped file of the used xml files
 * Configurable options
  * Remove unused references/footnotes in back or front
