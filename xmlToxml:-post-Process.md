@@ -4,11 +4,11 @@ Can be used to create a monograph/edited volume from a set of  chapters or a jou
 #### Features
 * JSON based configuration
 * Configurable options
- * Remove unused references/footnotes in back or front
  * Add Id numebering for  any tag type
  * Clean comments
- * Tag renumbering on-the-fly to avoid duplicates 
- * Creates a zipped file of the used xml files
+ * References/Footnote on-the-fly to avoid duplicates
+ * Automatic duplicate reference recognition and correction basedd on confired criteria 
+ * Creates a zipped file of the older versions of xml
 
 #### Source  
 * [Python module](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py)
