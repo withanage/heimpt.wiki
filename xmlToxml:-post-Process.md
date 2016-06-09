@@ -1,5 +1,5 @@
 #  Standalone module to combine, clean and modify a set of JATS XML files
-### Can be used to create a monograph/edited volume from a set of  chapters or a journal  from  a  set of articles. Can be combined with meTypeset, which is the typsetting tool to convert MS-Word/Open Office documents
+#### Can be used to create a monograph/edited volume from a set of  chapters or a journal  from  a  set of articles. Can be combined with meTypeset, which is the typsetting tool to convert MS-Word/Open Office documents
 
 ## Features
 * JSON based configuration (planned to interrgrate with OMP)
