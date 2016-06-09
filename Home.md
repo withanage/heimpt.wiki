@@ -1,6 +1,6 @@
 ## doc2pdf Conversion Pipeline
 
-* [Overview (Image)](https://github.com/withanage/mpt/wiki/doc2pdf:-Overview)
+* [Overview](https://github.com/withanage/mpt/wiki/doc2pdf:-Overview)
 
 ### Tests
 * [Test suite documentation](https://github.com/withanage/mpt/wiki/doc2pdf:-Test-Suite)
