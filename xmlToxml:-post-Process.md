@@ -12,4 +12,5 @@ Can be used to create a monograph/edited volume from a set of  chapters or a jou
  * Detailed logs to find errors in the xml
 
 #### Source  
-* [Link](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py)
+* [Python module](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py)
+* [Configuration file](https://github.com/withanage/mpt/blob/master/static/tools/postProcessConfig.json)
