@@ -14,8 +14,4 @@ Can be used to create a monograph/edited volume from a set of  chapters or a jou
 * [Python module](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py)
 * [Configuration file](https://github.com/withanage/mpt/blob/master/static/tools/postProcessConfig.json)
 
-#### Important functions
- * [main](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py#L382)
- * [Apply transformations](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py#L180:L195)
- * [Merge XML files](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py#L212:L240)
- * [Remove duplicate references](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py#L319#L351)
+
