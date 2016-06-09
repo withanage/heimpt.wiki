@@ -3,13 +3,12 @@ Can be used to create a monograph/edited volume from a set of  chapters or a jou
 
 #### Features
 * JSON based configuration
-* Creates a zipped file of the used xml files
 * Configurable options
  * Remove unused references/footnotes in back or front
  * Add Id numebering for  any tag type
  * Clean comments
  * Tag renumbering on-the-fly to avoid duplicates 
- * Detailed logs to find errors in the xml
+ * Creates a zipped file of the used xml files
 
 #### Source  
 * [Python module](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py)
