@@ -11,4 +11,4 @@ Can be used to create a monograph/edited volume from a set of  chapters or a jou
  * Tag renumbering on-the-fly to avoid duplicates 
  * Detailed logs to find errors in the xml
 #### Source  
-* [Link](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py#L83)
+* [Link](https://github.com/withanage/mpt/blob/master/static/tools/postProcess.py)
