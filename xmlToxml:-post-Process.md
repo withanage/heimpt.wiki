@@ -6,7 +6,7 @@ Can be used to create a monograph/edited volume from a set of  chapters or a jou
 * Configurable options
  * Add Id numebering for  any tag type
  * Clean comments
- * References/Footnote on-the-fly to avoid duplicates
+ * Clean References/Footnote on-the-fly to avoid duplicates
  * Automatic duplicate reference recognition and correction basedd on user-defined criteria 
  * Creates a zipped file of the older versions of xml
 
