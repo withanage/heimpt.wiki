@@ -24,7 +24,7 @@
 
 ### XSLT and XSL-FO processor lists
 
-* http://www.sagehill.net/docbookxsl/XSLprocessors.html#XSLTprocessors
+* [docbookxsl](http://www.sagehill.net/docbookxsl/XSLprocessors.html#XSLTprocessors)
 * http://www.sagehill.net/docbookxsl/FOprocessors.html
 
 ## Examples
