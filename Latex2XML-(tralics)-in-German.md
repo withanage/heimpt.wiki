@@ -3,11 +3,6 @@ Tralics( Latex -&gt; XML)
 
 ![latex.png](https://raw.githubusercontent.com/withanage/mpt/master/static/images/tralics.png)
 
--   Server: serv21
-
-    -   Verzeichnisse:/usr/local/tralics-2.15.4
-
-    -   externe Ansprechpartner:
 
 -   Quelle : [tralics](http://www-sop.inria.fr/marelle/tralics/)
 
@@ -54,19 +49,8 @@ Arguments=['/usr/local/tralics-2.15.4/src/tralics', '-confdir', '/usr/local/tral
 Prozess = subprocess.call(Arguments)
 ```
 
-Hilfe Skripts
--------------
 
--   Herr [Thoden](mailto:kthoden@mpiwg-berlin.mpg.de) von MPIWG Berlin
-    hat Zugang zu
-    [EOASckripts](https://github.molgen.mpg.de/withanage/EOASkripts/) gegeben.
-    EOASckripts ist eine Hilfeskript für
-    [tralics](http://www-sop.inria.fr/marelle/tralics/)
 
--   Nutzer: withanage
-
-Updates
--------
 
 Siehe [\#Installation](#Installation)
 
