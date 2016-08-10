@@ -1,7 +1,7 @@
 Tralics( Latex -&gt; XML)
 =========================
 
-![latex.png](https://heidi.ub.uni-heidelberg.de/itwiki//itwiki/latex2xml?action=AttachFile&do=get&target=latex.png)
+![latex.png](https://raw.githubusercontent.com/withanage/mpt/master/static/images/tralics.png)
 
 -   Server: serv21
 
