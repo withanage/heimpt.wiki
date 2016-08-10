@@ -1,7 +1,7 @@
 ## Documentation
 
-* [Antenna House Formatter](www.antennahouse.com/product/ahf60/docs/)
-* [Apache FOP]()
+* [Antenna House Formatter](httü://www.antennahouse.com/product/ahf60/docs/)
+* [Apache FOP](https://xmlgraphics.apache.org/fop/)
 * [mPDF](http://mpdf1.com/manual/)
 * [Prince](http://www.princexml.com/doc/)
 
