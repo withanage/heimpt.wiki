@@ -1,1 +1,1 @@
-Editing workflow
+Monograph Publication Tool
