@@ -7,7 +7,7 @@
  *  Eine Anbindung  an OMP ist nötig, damit Metadaten doppelt-gepflegt werden.
  *  Aktuellen Prozess-Workflow  soll  automatisiert und Infrastruktur angepasst werden, damit  Kapitel-Dateien aus OMP in der gewünschten Reihen-folge zusammen-gefügt werden.
  
-
+![doc2pdf](https://raw.githubusercontent.com/withanage/mpt/master/static/images/doc2pdf3.png)
 
 ## Aktuelle Entwicklungen
 * PKP baut ein Editor für Journal-Artikel  (Stanford Grant mit Substance)
