@@ -5,6 +5,7 @@
 * XML Schema Erweiterung
  *  XML Dateien bestehen aus 3 Teilen (Front-matter, Body, Backmatter). Front-matter muss erweitert werden, um Metadaten  für  Druckausgaben zu behalten.
  *  Eine Anbindung  an OMP ist nötig, damit Metadaten nicht verdoppelt gepflegt werden.
+ * Metadaten Änderugen soll auch in HTML-Anzeige reflektiert werden, damit bessere Suchbarkeit gewährleistet wird.
 *  Aktuellen Prozess-Workflow  soll  automatisiert und Infrastruktur angepasst werden, damit  Kapitel-Dateien aus OMP in der gewünschten Reihen-folge zusammen-gefügt werden.
  
 ![doc2pdf](https://raw.githubusercontent.com/withanage/mpt/master/static/images/doc2pdf3.png)
