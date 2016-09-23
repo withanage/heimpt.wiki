@@ -1,4 +1,5 @@
-[doc2pdf](https://raw.githubusercontent.com/withanage/mpt/master/static/images/doc2pdf2.png)
+![doc2pdf](https://raw.githubusercontent.com/withanage/mpt/master/static/images/doc2pdf2.png)
+
 ## Nächste Schritte
 
 * XML Schema Erweiterung
