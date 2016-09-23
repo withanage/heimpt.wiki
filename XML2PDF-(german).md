@@ -14,7 +14,7 @@
 * BOX  Model Entwicklung mit dymanische Schrift-größen für das Produktions Workflow
 * Stockheimer, Alte Aula
 * Mishra : Beratung & MathML Intergration( Warte auf Anforderungs-liste)
-* 
+
 
 ## Aktuelle Entwicklungen
 * PKP  erweitert XML Editor für Journal-Artikel  (Stanford Mittel mit Substance) : Ende 2016 Freigabe für ausgewählte Nutzer. Arbeitet mit einem Corpus von circa 500 Journal Artikeln . Ziel 80% Automatisierung
