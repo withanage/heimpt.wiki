@@ -6,5 +6,12 @@
  *  XML Dateien bestehen aus 3 Teilen (Front-matter, Body, Backmatter). Front-matter muss erweitert werden, um Metadaten  für  Druckausgaben zu behalten.
  *  Eine Anbindung  an OMP ist nötig, damit Metadaten doppelt-gepflegt werden.
  *  Aktuellen Prozess-Workflow  soll  automatisiert und Infrastruktur angepasst werden, damit  Kapitel-Dateien aus OMP in der gewünschten Reihen-folge zusammen-gefügt werden.
- *
-* 
+ 
+
+
+## Aktuelle Entwicklungen
+* PKP baut ein Editor für Journal-Artikel  (Stanford Grant mit Substance)
+* OJS 3.0 kommt mit Lens-viewer  (Vorbereitungen können getroffen werden)
+* PKP Annual General Meeting (Virtuell) 21.09.16  [PDF](https://pkp.sfu.ca/wp-content/uploads/2016/09/pkp-annual-report-2015.pdf)
+
+
