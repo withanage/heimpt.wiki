@@ -11,7 +11,7 @@
 ![doc2pdf](https://raw.githubusercontent.com/withanage/mpt/master/static/images/doc2pdf3.png)
 
 ## Aktuelle Entwicklungen
-* PKP  erweitert XML Editor für Journal-Artikel  (Stanford Grant mit Substance)
+* PKP  erweitert XML Editor für Journal-Artikel  (Stanford Mittel mit Substance) : Ende 2016 Freigabe für ausgewählte Nutzer. Arbeitet mit einem Corpus von circa 500 Journal Artikeln . Ziel 80% Automatisierung
 * OJS 3.0 kommt mit Lens-viewer  (Vorbereitungen können getroffen werden)
 * PKP Annual General Meeting (Virtuell) 21.09.16  [PDF](https://pkp.sfu.ca/wp-content/uploads/2016/09/pkp-annual-report-2015.pdf)
 
