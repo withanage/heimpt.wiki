@@ -20,18 +20,19 @@
 
 ## PDF-Produktion
 ### Bis-jetzt
- * Workflow-Intergrations Skript
- * Test-Bericht von CSS gegen FO (Teil vom Geschäfstmodel)
- * Automatisierungs-skript für Teil-XML Dateien
+ * Workflow-Intergration-Skript
+ * Test-Bericht von CSS gegen FO (Teil vom Geschäftmodel)
+ * Automatisierungs-Skript für Teil-XML Dateien
  
 ### TODO
  * Ausbau des Workflow Intergrations-skript
- * Erweiterung der XMl-Schema
- * Inkrementelles Intergration Layout-Anforderungen
+ * Erweiterung der XML-Schema
+ * Inkrementelles Integration Layout-Anforderungen
 
 ## Aktuelle externe Entwicklungen
 * PKP  erweitert  Substance XML Editor für Journal-Artikel  (Stanford Mittel mit Substance) : Ende 2016 Freigabe für ausgewählte Nutzer (auch wir)
 * OJS 3.0 kommt mit Lens-viewer und Bootstrap (http://journals.sfu.ca/present3/)
 * PKP Annual General Meeting (Virtuell) 21.09.16  [PDF](https://pkp.sfu.ca/wp-content/uploads/2016/09/pkp-annual-report-2015.pdf)
+
 
 
