@@ -16,7 +16,7 @@
 * SVG-Anbindung
 * MathML  Intergration
 * Stockheimer, Alte Aula Produktion
-* Mishra : Beratung & MathML  Erweiterung ( Warte auf Anforderungs-liste)
+* Mishra : Beratung & MathML  Erweiterung für Sanskrit ( Warte auf Anforderungs-liste)
 
 ## PDF-Produktion
 ### Bis-jetzt
