@@ -8,6 +8,7 @@
  * Metadaten Änderugen soll auch in HTML-Anzeige reflektiert werden, damit bessere Suchbarkeit gewährleistet wird.
 *  Aktuellen Prozess-Workflow  soll  automatisiert und Infrastruktur angepasst werden, damit  Kapitel-Dateien aus OMP in der gewünschten Reihen-folge zusammen-gefügt werden.
  
+
 ![doc2pdf](https://raw.githubusercontent.com/withanage/mpt/master/static/images/doc2pdf3.png)
 
 ## Buch- Produktion
@@ -17,9 +18,19 @@
 * Stockheimer, Alte Aula Produktion
 * Mishra : Beratung & MathML  Erweiterung ( Warte auf Anforderungs-liste)
 
+## PDF-Produktion
+### Bis-jetzt
+ * Workflow-Intergrations Skript
+ * Test-Bericht von CSS gegen FO (Teil vom Geschäfstmodel)
+ * Automatisierungs-skript für Teil-XML Dateien
+ 
+### TODO
+ * Ausbau des Workflow Intergrations-skript
+ * Erweiterung der XMl-Schema
+ * Inkrementelles Intergration Layout-Anforderungen
 
-## Aktuelle Entwicklungen
-* PKP  erweitert XML Editor für Journal-Artikel  (Stanford Mittel mit Substance) : Ende 2016 Freigabe für ausgewählte Nutzer.
+## Aktuelle externe Entwicklungen
+* PKP  erweitert  Substance XML Editor für Journal-Artikel  (Stanford Mittel mit Substance) : Ende 2016 Freigabe für ausgewählte Nutzer (auch wir)
 * OJS 3.0 kommt mit Lens-viewer und Bootstrap (http://journals.sfu.ca/present3/)
 * PKP Annual General Meeting (Virtuell) 21.09.16  [PDF](https://pkp.sfu.ca/wp-content/uploads/2016/09/pkp-annual-report-2015.pdf)
 
