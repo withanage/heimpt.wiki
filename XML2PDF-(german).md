@@ -12,8 +12,10 @@
 
 ## Buch- Produktion
 * BOX  Model Entwicklung mit dymanische Schrift-größen für das Produktions Workflow
-* Stockheimer, Alte Aula
-* Mishra : Beratung & MathML Intergration( Warte auf Anforderungs-liste)
+* SVG-Anbindung
+* MathML  Intergration
+* Stockheimer, Alte Aula Produktion
+* Mishra : Beratung & MathML  Erweiterung ( Warte auf Anforderungs-liste)
 
 
 ## Aktuelle Entwicklungen
