@@ -6,5 +6,8 @@
 * [Test suite documentation](https://github.com/withanage/mpt/wiki/doc2pdf:-Test-Suite)
 * [Test reports](https://github.com/withanage/mpt/wiki/doc2pdf:-Tests)
 
+### Pre-process  Tools
+ *  [ Various methods to prepare your input files]
 ### Post Process Tools
  * [Merge, clean, set IDs, remove duplicates etc.](https://github.com/withanage/mpt/wiki/xmlToxml:-post-Process)
+
