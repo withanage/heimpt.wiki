@@ -13,6 +13,7 @@
  * Project typesetters are listed under typesetters
    * Each typesetter has a unique name pro configuration file.
    * typesetters  -> executable defines the executable path of the typesetter or any other application
+
    * typesetters  -> arguments defines  a certain configuration  of the typesetter for  the current configuration. Same typesetter can be defined using different configurations. 
    
 
